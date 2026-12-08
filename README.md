@@ -2,7 +2,7 @@
 
 Personal website and consulting site for **Jacob Chesslo** — software engineer and physicist. A fast, accessible, statically-rendered site with cinematic scroll-driven canvas scenes (a Lorenz attractor on the science page, connecting community clusters on the lifestyle page).
 
-**Live:** https://jacobchesslo.github.io
+**Live:** https://jacobchesslo.com
 
 ## Stack
 
