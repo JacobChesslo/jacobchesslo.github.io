@@ -6,7 +6,7 @@
   "description": "Personal website and consulting site for Jacob Chesslo — software engineer and physicist.",
   "author": "Jacob Chesslo",
   "license": "UNLICENSED",
-  "homepage": "https://jacobchesslo.github.io",
+  "homepage": "https://jacobchesslo.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/JacobChesslo/jacobchesslo.github.io.git"
